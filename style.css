@@ -472,9 +472,10 @@ footer {
     width: 180px;
 }
 @media (max-width: 768px) {
-    section {
-        height: auto;
-        min-height: auto;
-        padding: 50px 20px;
+    #about .education-container {
+        flex-wrap: wrap;
+    }
+    #about .education-card {
+        width: 140px;
     }
 }
