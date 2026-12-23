@@ -473,9 +473,9 @@ footer {
 }
 @media (max-width: 768px) {
     #about .education-container {
-        flex-wrap: wrap;
+        grid-template-columns: repeat(2, 1fr);
     }
     #about .education-card {
-        width: 140px;
+        width: auto;
     }
 }
