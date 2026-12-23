@@ -473,7 +473,8 @@ footer {
 }
 @media (max-width: 768px) {
     section {
+        height: auto;
         min-height: auto;
-        padding: 60px 20px;
+        padding: 50px 20px;
     }
 }
