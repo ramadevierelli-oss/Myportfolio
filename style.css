@@ -435,12 +435,12 @@ section h2 {
     text-align: center;
 }
 #about {
-    min-height: 100vh;
+    min-height: auto;
     padding-top: 140px;
     box-sizing: border-box;
 }
 section {
-    min-height: 100vh;
+    min-height: auto;
     padding-top: 120px;
     box-sizing: border-box;
 }
