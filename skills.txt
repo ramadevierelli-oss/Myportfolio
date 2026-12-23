@@ -1,1 +1,1 @@
-"My Skills - HTML,CSS,JavaScript,PHP,MySQL"
+"Fronted - HTML, CSS, JavaScript | Backend - Python, Java | Database  - MySQL"
