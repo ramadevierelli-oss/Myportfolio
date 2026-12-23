@@ -327,3 +327,147 @@ footer {
         font-size: 24px;
     }
 }
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.skill-box {
+    background: rgba(255, 255, 255, 0.12);
+    width: 165px;
+    padding: 25px 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.skill-box h3 {
+    color: #00cfff;
+    margin-bottom: 12px;
+}
+
+.skill-box p {
+    color: white;
+    line-height: 1.6;
+}
+.project-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.project-card {
+    background: rgba(255, 255, 255, 0.12);
+    width: 300px;
+    padding: 25px 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.project-card h3 {
+    color: #00cfff;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: white;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.project-btn {
+    display: inline-block;
+    background: #00cfff;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.education-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.education-card {
+    background: rgba(255, 255, 255, 0.12);
+    width: 320px;
+    padding: 25px 20px;
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+}
+
+.education-card h3 {
+    color: #00cfff;
+    margin-bottom: 12px;
+}
+
+.education-card .college {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.education-card p {
+    margin-bottom: 12px;
+}
+
+.status {
+    display: inline-block;
+    background: #00cfff;
+    color: black;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+#education h2 {
+    text-align: center;
+}
+section h2 {
+    text-align: center;
+}
+#about {
+    min-height: 100vh;
+    padding-top: 140px;
+    box-sizing: border-box;
+}
+section {
+    min-height: 100vh;
+    padding-top: 120px;
+    box-sizing: border-box;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    color: white;
+    background: rgba(0, 0, 0, 0.3);
+}
+#about .education-card {
+    width: 200px;
+    padding: 18px 12px;
+}
+
+#about .education-card h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+#about .education-card p {
+    margin-bottom: 0;
+}
+#about .education-container {
+    flex-wrap: nowrap;
+    gap: 15px;
+}
+
+#about .education-card {
+    width: 180px;
+}
