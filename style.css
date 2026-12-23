@@ -471,3 +471,9 @@ footer {
 #about .education-card {
     width: 180px;
 }
+@media (max-width: 768px) {
+    section {
+        min-height: auto;
+        padding: 60px 20px;
+    }
+}
